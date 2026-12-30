@@ -28,15 +28,22 @@ def scan_devices():
       return True
 
 if scan_devices():
-    oled.rect(0, 0, 128, 64, 1)
-    oled.fill_rect(2, 2, 30, 30, 1)
-    oled.fill_rect(4, 4, 26, 26, 0)
-    oled.vline(9, 8, 22, 1)
-    oled.vline(16, 2, 22, 1)
-    oled.vline(23, 8, 22, 1)
-    oled.fill_rect(27, 24, 1, 2, 1)
-    oled.text('CypherList', 38, 2, 1)
-    oled.text('by hocuda', 38, 14, 1)
+    oled.rect(0, 0, 128, 64, 1) # screen wide rect
+    
+    # lock 
+    oled.fill_rect(5, 34, 25, 25, 1) #base of the lock
+    oled.fill_rect(8, 15, 4, 20, 1) 
+    oled.fill_rect(23, 15, 4, 20, 1)
+    oled.fill_rect(10, 13, 15, 4, 1)
+    # oled.vline(15, 0, 40, 0)
+    
+    # keyhole
+    oled.fill_rect(15, 42, 5, 5, 0)
+    oled.fill_rect(16, 41, 3, 10, 0)
+    oled.fill_rect(14, 43, 7, 3, 0)
+
+    oled.text('CypherList', 38, 12, 1)
+    oled.text('by hocuda', 38, 24, 1)
     oled.text('', 38, 26, 1)
-    oled.text('ver0.0.1', 18, 50, 1)
+    oled.text('ver0.0.1', 38, 50, 1)
     oled.show()
